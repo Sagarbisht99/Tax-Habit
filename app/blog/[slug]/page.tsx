@@ -8,6 +8,7 @@ import OpenQuoteButton from "../../../components/OpenQuoteButton";
 import Breadcrumb from "../../../components/Breadcrumb";
 import SiteHeader from "../../../components/SiteHeader";
 import { blogPosts, getPost } from "../../../lib/blog-posts";
+import { pageMetadata } from "../../../lib/seo";
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
@@ -20,19 +21,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = getPost(slug);
-  return {
+  return pageMetadata({
     title: post?.title ?? "Article",
-    description: post?.excerpt,
-    alternates: { canonical: `/blog/${slug}` },
-    openGraph: {
-      type: "article",
-      title: post?.title ?? "Article",
-      description: post?.excerpt,
-      url: `/blog/${slug}`,
-      images: post ? [post.image] : undefined,
-      publishedTime: post ? new Date(post.date).toISOString() : undefined,
-    },
-  };
+    description: post?.excerpt ?? "Tax and accounting guide from Tax Habit Advisory.",
+    path: `/blog/${slug}`,
+    image: post?.image,
+    type: "article",
+    publishedTime: post ? new Date(post.date).toISOString() : undefined,
+  });
 }
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

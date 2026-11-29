@@ -1,12 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import Footer from "../../components/Footer";
 import PageHero from "../../components/PageHero";
 import SiteHeader from "../../components/SiteHeader";
 
-export const metadata: Metadata = {
-  title: "Terms & Conditions - Tax Habit",
-  description: "Terms governing the use of Tax Habit's accounting and compliance services.",
-};
+export const metadata = pageMetadata({
+  title: "Terms & Conditions | Tax Habit Advisory",
+  description:
+    "Read the terms governing the use of Tax Habit Advisory's website, accounting, tax filing and compliance services.",
+  path: "/terms",
+});
 
 const sections = [
   {

@@ -1,14 +1,16 @@
-import type { Metadata } from "next";
-import Link from "next/link";
+import { pageMetadata } from "../../lib/seo";
 import Footer from "../../components/Footer";
 import PageHero from "../../components/PageHero";
 import SiteHeader from "../../components/SiteHeader";
+import SitemapIndex from "../../components/SitemapIndex";
 import { blogPosts, catalogServices } from "../../lib/content";
 
-export const metadata: Metadata = {
-  title: "Sitemap - Tax Habit Advisory",
-  description: "Browse all pages, services and articles on Tax Habit Advisory.",
-};
+export const metadata = pageMetadata({
+  title: "Sitemap | All Pages, Services & Articles",
+  description:
+    "Browse every page, accounting service and tax guide published on Tax Habit Advisory, taxhabit.in.",
+  path: "/sitemap",
+});
 
 const sections = [
   {
@@ -55,50 +57,7 @@ export default function SitemapPage() {
 
         <section className="bg-white py-14">
           <div className="mx-auto w-full max-w-[1260px] px-5 sm:px-8">
-            <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-              {sections.map((section) => (
-                <div key={section.title} className="rounded-2xl border border-navy/10 bg-[#F7FAFD] p-6">
-                  <h2 className="text-[19px] font-bold text-navy">{section.title}</h2>
-                  <ul className="mt-4 space-y-3">
-                    {section.links.map((link) => (
-                      <li key={link.label}>
-                        <Link href={link.href} className="text-[15px] text-[#333] transition hover:text-green">
-                          {link.label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
-              <div className="rounded-2xl border border-navy/10 p-6">
-                <h2 className="text-[19px] font-bold text-navy">All Services ({catalogServices.length})</h2>
-                <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  {catalogServices.map((service) => (
-                    <li key={service.slug}>
-                      <Link href={`/services/${service.slug}`} className="text-[14px] text-[#333] transition hover:text-green">
-                        {service.number}. {service.title}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div className="rounded-2xl border border-navy/10 p-6">
-                <h2 className="text-[19px] font-bold text-navy">All Articles ({blogPosts.length})</h2>
-                <ul className="mt-4 space-y-2">
-                  {blogPosts.map((post) => (
-                    <li key={post.slug}>
-                      <Link href={`/blog/${post.slug}`} className="text-[14px] text-[#333] transition hover:text-green">
-                        {post.title}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
+            <SitemapIndex sections={sections} services={catalogServices} posts={blogPosts} />
           </div>
         </section>
       </main>

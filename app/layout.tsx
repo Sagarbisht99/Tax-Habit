@@ -81,9 +81,30 @@ const organizationSchema = {
     addressRegion: "Delhi",
     addressCountry: "IN",
   },
-  areaServed: { "@type": "Country", name: "India" },
+  areaServed: [
+    { "@type": "Country", name: "India" },
+    { "@type": "City", name: "New Delhi" },
+  ],
   priceRange: "₹₹",
-  sameAs: [`${siteUrl}/about`, `${siteUrl}/blog`],
+  openingHours: "Mo-Sa 09:30-19:00",
+  knowsAbout: [
+    "GST filing",
+    "GST registration",
+    "Income tax returns",
+    "TDS filing",
+    "Bookkeeping",
+    "Company incorporation",
+    "Business advisory",
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+91-80765-69863",
+    email: "taxhabitsolutions@gmail.com",
+    contactType: "customer service",
+    areaServed: "IN",
+    availableLanguage: ["en", "hi"],
+  },
+  sameAs: [`${siteUrl}/about`, `${siteUrl}/services`, `${siteUrl}/blog`, `${siteUrl}/contact`],
 };
 
 const websiteSchema = {

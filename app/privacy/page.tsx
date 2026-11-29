@@ -1,12 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import Footer from "../../components/Footer";
 import PageHero from "../../components/PageHero";
 import SiteHeader from "../../components/SiteHeader";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy - Tax Habit",
-  description: "How Tax Habit collects, uses and protects your information.",
-};
+export const metadata = pageMetadata({
+  title: "Privacy Policy | Tax Habit Advisory",
+  description:
+    "Learn how Tax Habit Advisory collects, uses, shares and protects the personal and business information you share with us.",
+  path: "/privacy",
+});
 
 const sections = [
   {

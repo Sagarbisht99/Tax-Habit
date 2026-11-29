@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { blogPosts, catalogServices } from "../lib/content";
+import JsonLd from "./JsonLd";
 
 const pageNames: Record<string, string> = {
   about: "About Us",
@@ -39,7 +40,20 @@ export default function Breadcrumb() {
   });
 
   return (
-    <nav aria-label="Breadcrumb" className="mb-6">
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: items.map((item, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            name: item.label,
+            ...(item.href ? { item: `https://taxhabit.in${item.href}` } : {}),
+          })),
+        }}
+      />
+      <nav aria-label="Breadcrumb" className="mb-6">
       <ol className="flex flex-wrap items-center gap-1.5 text-[14px] text-[#666]">
         {items.map((item, index) => (
           <li key={`${item.label}-${index}`} className="flex items-center gap-1.5">
@@ -54,6 +68,7 @@ export default function Breadcrumb() {
           </li>
         ))}
       </ol>
-    </nav>
+      </nav>
+    </>
   );
 }

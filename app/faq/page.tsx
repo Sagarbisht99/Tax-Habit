@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import Link from "next/link";
 import FAQAccordion from "../../components/FAQAccordion";
 import JsonLd from "../../components/JsonLd";
@@ -8,10 +8,12 @@ import PageHero from "../../components/PageHero";
 import SiteHeader from "../../components/SiteHeader";
 import { generalFaqs } from "../../lib/content";
 
-export const metadata: Metadata = {
-  title: "FAQ - Tax Habit Advisory",
-  description: "Answers to common questions about GST, ITR, TDS, pricing and our services.",
-};
+export const metadata = pageMetadata({
+  title: "Frequently Asked Questions | GST, ITR & TDS",
+  description:
+    "Find answers about GST filing, ITR, TDS, bookkeeping pricing, required documents and filing timelines from Tax Habit Advisory's frequently asked questions.",
+  path: "/faq",
+});
 
 export default function FAQPage() {
   return (

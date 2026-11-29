@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import CountUp from "../../components/CountUp";
 import Image from "next/image";
 import Link from "next/link";
@@ -8,10 +8,12 @@ import Breadcrumb from "../../components/Breadcrumb";
 import OpenQuoteButton from "../../components/OpenQuoteButton";
 import SiteHeader from "../../components/SiteHeader";
 
-export const metadata: Metadata = {
-  title: "Contact Us - Tax Habit",
-  description: "Talk to Tax Habit about GST filing, ITR, TDS, registrations and complete accounting support.",
-};
+export const metadata = pageMetadata({
+  title: "Contact Tax Habit Advisory | Dwarka, New Delhi",
+  description:
+    "Contact Tax Habit Advisory at A1-228 madhu vihar new delhi dwarka sec 3 for GST, ITR, TDS and bookkeeping support. Call +91 80765 69863 or book a free consultation.",
+  path: "/contact",
+});
 
 const stats = [
   {

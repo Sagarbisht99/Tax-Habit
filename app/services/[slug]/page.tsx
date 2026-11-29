@@ -10,6 +10,7 @@ import Footer from "../../../components/Footer";
 import Breadcrumb from "../../../components/Breadcrumb";
 import SiteHeader from "../../../components/SiteHeader";
 import { catalogServices, getService, stats } from "../../../lib/content";
+import { pageMetadata } from "../../../lib/seo";
 
 export function generateStaticParams() {
   return catalogServices.map((service) => ({ slug: service.slug }));
@@ -22,17 +23,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const service = getService(slug);
-  return {
-    title: service ? service.title : "Service",
-    description: service?.description,
-    alternates: { canonical: `/services/${slug}` },
-    openGraph: {
-      title: service?.title ?? "Service",
-      description: service?.description,
-      url: `/services/${slug}`,
-      images: service ? [service.image] : undefined,
-    },
-  };
+  return pageMetadata({
+    title: service?.title ?? "Service",
+    description: service?.description ?? "Accounting and compliance service from Tax Habit Advisory.",
+    path: `/services/${slug}`,
+    image: service?.image,
+  });
 }
 
 export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {

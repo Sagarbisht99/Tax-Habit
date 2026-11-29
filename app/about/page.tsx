@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import CountUp from "../../components/CountUp";
 import Image from "next/image";
 import Footer from "../../components/Footer";
@@ -6,10 +6,12 @@ import PageHero from "../../components/PageHero";
 import SiteHeader from "../../components/SiteHeader";
 import OpenQuoteButton from "../../components/OpenQuoteButton";
 
-export const metadata: Metadata = {
-  title: "About Us - Tax Habit",
-  description: "Learn about Tax Habit, an Indian accounting firm offering GST, ITR, TDS and bookkeeping services.",
-};
+export const metadata = pageMetadata({
+  title: "About Tax Habit Advisory | Accounting Firm in Dwarka, Delhi",
+  description:
+    "Meet Tax Habit Advisory, a Delhi-based accounting firm helping Indian startups and MSMEs with GST filing, income tax returns, TDS, bookkeeping and business advisory. Small Habit, Big Impact.",
+  path: "/about",
+});
 
 const values = [
   {

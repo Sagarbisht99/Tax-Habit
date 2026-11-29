@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import CountUp from "../../components/CountUp";
 import Link from "next/link";
 import Footer from "../../components/Footer";
@@ -8,11 +8,12 @@ import OpenQuoteButton from "../../components/OpenQuoteButton";
 import SiteHeader from "../../components/SiteHeader";
 import { catalogServices, stats } from "../../lib/content";
 
-export const metadata: Metadata = {
-  title: "Our Services - Tax Habit Advisory",
+export const metadata = pageMetadata({
+  title: "Accounting & Compliance Services in Delhi | Tax Habit",
   description:
-    "Explore GST, income tax, TDS, bookkeeping, company incorporation and advisory services at Tax Habit Advisory, taxhabit.in.",
-};
+    "Explore 18 accounting and compliance services in Delhi: GST return filing from Rs.999, GST registration, ITR, TDS, bookkeeping, company incorporation and advisory support.",
+  path: "/services",
+});
 
 export default function ServicesPage() {
   return (

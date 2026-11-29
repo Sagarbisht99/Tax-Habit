@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import Footer from "../../components/Footer";
@@ -6,10 +6,12 @@ import PageHero from "../../components/PageHero";
 import SiteHeader from "../../components/SiteHeader";
 import { blogPosts } from "../../lib/blog-posts";
 
-export const metadata: Metadata = {
-  title: "Blog - Tax Habit",
-  description: "Practical guides on GST, ITR, TDS and accounting for Indian businesses.",
-};
+export const metadata = pageMetadata({
+  title: "Tax & Accounting Blog | GST, ITR & TDS Guides",
+  description:
+    "Read practical guides on GST filing, GST registration, ITR, TDS and accounting compliance for Indian businesses, written by the experts at Tax Habit Advisory.",
+  path: "/blog",
+});
 
 export default function BlogPage() {
   const [featured, ...rest] = blogPosts;
