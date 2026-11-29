@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tax Habit Advisory
 
-## Getting Started
+Marketing and lead-generation website for **Tax Habit Advisory** — an Indian accounting and compliance firm.
 
-First, run the development server:
+> **Small Habit, Big Impact** · [taxhabit.in](https://taxhabit.in)
+
+The site covers GST filing and registration, income tax returns, TDS, bookkeeping, company incorporation and business advisory services for startups, MSMEs and growing businesses across India. All content is served from static JSON — no database is required.
+
+## Tech stack
+
+- **Next.js 16** (App Router, Turbopack, Cache Components)
+- **React 19** + **TypeScript**
+- **Tailwind CSS 4** (via `@tailwindcss/turbopack`)
+- **TanStack Query 5** for client-side mutation state
+- **Nodemailer** for enquiry emails
+- Self-hosted **Figtree** variable font
+- Groq API (optional) for the "CA Wala" chatbot, with a built-in fallback
+
+## Features
+
+- 18 service pages, 10 blog articles, FAQ, terms, privacy and sitemap pages
+- Static content in `data/content.json`, typed accessors in `lib/content.ts`
+- Quote popup opened from every CTA via a `taxhabit:open-popup` custom event
+- Contact and quote forms with validation, loading/error/success states and email delivery
+- "CA Wala" AI assistant with a full-screen mobile chat experience
+- Floating call, WhatsApp and service marquee widgets
+- SEO: per-page canonical, Open Graph, Twitter cards, JSON-LD (`AccountingService`, `WebSite`, `Service`, `Article`, `FAQPage`, `BreadcrumbList`), `robots.txt`, `sitemap.xml` and web manifest
+- Responsive layouts verified from 320px to 1440px, reduced-motion support
+- Security headers (`nosniff`, `Referrer-Policy`, `SAMEORIGIN`, `Permissions-Policy`)
+
+## Getting started
+
+Requirements: **Node.js 20.9+** and npm.
 
 ```bash
+npm install
+cp .env.example .env.local   # then fill in your values
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Environment variables are read from `.env.local` locally and must also be configured on the hosting platform. `.env*` files are git-ignored — secrets are never committed.
 
-## Learn More
+| Variable | Purpose |
+| --- | --- |
+| `GROQ_API_KEY` | Groq key for the CA Wala chatbot (optional; fallback replies are used when missing) |
+| `SMTP_HOST` | SMTP host, e.g. `smtp.gmail.com` |
+| `SMTP_PORT` | SMTP port, usually `587` |
+| `SMTP_USER` | SMTP login email |
+| `SMTP_PASS` | Gmail app password (not your regular account password) |
+| `CONTACT_EMAIL` | Fallback recipient address |
+| `TO_EMAILS` | Comma-separated enquiry recipients |
+| `CC_EMAIL` | Comma-separated CC recipients |
 
-To learn more about Next.js, take a look at the following resources:
+When SMTP is not configured, the contact API logs the enquiry and returns a successful demo response so the UI still works in development.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run dev     # development server
+npm run build   # production build
+npm run start   # serve the production build
+npm run lint    # ESLint
+```
 
-## Deploy on Vercel
+## Project structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```text
+app/
+  api/contact/route.ts    # Nodemailer enquiry endpoint
+  api/chat/route.ts       # CA Wala assistant endpoint
+  services/[slug]/        # 18 static service pages
+  blog/[slug]/            # 10 static articles
+  robots.ts, sitemap.ts, manifest.ts
+components/               # Header, footer, forms, widgets, animations
+data/content.json         # All site content
+lib/                      # Typed content accessors and SEO helper
+public/images/            # Local images and logos
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contact
+
+- Phone / WhatsApp: **+91 80765 69863**
+- Email: **taxhabitsolutions@gmail.com**
+- Address: **A1-228 madhu vihar new delhi dwarka sec 3**
+
+## Deployment
+
+Build with `npm run build` and deploy the standard Next.js output (for example on Vercel). Add all environment variables from the table above to the hosting dashboard so enquiry emails work in production.
