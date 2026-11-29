@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useContactMutation } from "./useContactMutation";
 
 export default function PopupForm() {
   const [open, setOpen] = useState(false);
   const [sent, setSent] = useState(false);
-  const [pending, setPending] = useState(false);
-  const [error, setError] = useState("");
+  const mutation = useContactMutation("Quick quote popup");
+  const errorMessage = mutation.error instanceof Error ? mutation.error.message : "";
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -58,27 +59,16 @@ export default function PopupForm() {
             </div>
 
             <form
-              onSubmit={async (event) => {
+              onSubmit={(event) => {
                 event.preventDefault();
-                setPending(true);
-                setError("");
                 const form = event.currentTarget;
                 const data = Object.fromEntries(new FormData(form));
-                try {
-                  const response = await fetch("/api/contact", {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify({ ...data, source: "Quick quote popup" }),
-                  });
-                  const result = await response.json();
-                  if (!result.ok) throw new Error(result.error || "Something went wrong.");
-                  setSent(true);
-                  form.reset();
-                } catch (err) {
-                  setError(err instanceof Error ? err.message : "Something went wrong.");
-                } finally {
-                  setPending(false);
-                }
+                mutation.mutate(data, {
+                  onSuccess: () => {
+                    setSent(true);
+                    form.reset();
+                  },
+                });
               }}
               className="space-y-4 p-6"
             >
@@ -113,12 +103,13 @@ export default function PopupForm() {
 
               <button
                 type="submit"
-                className="w-full rounded-[7px] bg-green py-3 text-[16px] font-semibold text-white transition hover:brightness-110"
+                disabled={mutation.isPending}
+                className="w-full rounded-[7px] bg-green py-3 text-[16px] font-semibold text-white transition hover:brightness-110 disabled:opacity-60"
               >
-                Request Callback
+                {mutation.isPending ? "Sending..." : "Request Callback"}
               </button>
 
-              {error && <p role="alert" className="mt-3 text-[14px] font-medium text-red-600">{error}</p>}
+              {errorMessage && <p role="alert" className="mt-3 text-[14px] font-medium text-red-600">{errorMessage}</p>}
               {sent && (
                 <p role="status" className="rounded-lg bg-green/10 px-3 py-2 text-[15px] font-medium text-green">
                   Thank you! We&apos;ll contact you shortly.

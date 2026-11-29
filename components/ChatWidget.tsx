@@ -1,5 +1,6 @@
 "use client";
 
+import { useMutation } from "@tanstack/react-query";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
@@ -10,7 +11,18 @@ const suggestions = ["GST filing", "ITR pricing", "GST registration", "Service i
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
-  const [loading, setLoading] = useState(false);
+  const mutation = useMutation({
+    mutationFn: async (conversation: Message[]) => {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: conversation }),
+      });
+      const data = await response.json();
+      return String(data.reply || "Something went wrong. Please try again.");
+    },
+  });
+  const loading = mutation.isPending;
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
@@ -33,31 +45,22 @@ export default function ChatWidget() {
     };
   }, [open]);
 
-  async function sendMessage(text: string) {
+  function sendMessage(text: string) {
     const value = text.trim();
-    if (!value || loading) return;
+    if (!value || mutation.isPending) return;
 
     const next: Message[] = [...messages, { role: "user", content: value }];
     setMessages(next);
     setInput("");
-    setLoading(true);
 
-    try {
-      const response = await fetch("/api/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: next }),
-      });
-      const data = await response.json();
-      setMessages([...next, { role: "assistant", content: data.reply || "Something went wrong. Please try again." }]);
-    } catch {
-      setMessages([
-        ...next,
-        { role: "assistant", content: "I couldn't connect right now. Please try again in a moment." },
-      ]);
-    } finally {
-      setLoading(false);
-    }
+    mutation.mutate(next, {
+      onSuccess: (reply) => setMessages([...next, { role: "assistant", content: reply }]),
+      onError: () =>
+        setMessages([
+          ...next,
+          { role: "assistant", content: "I couldn't connect right now. Please try again in a moment." },
+        ]),
+    });
   }
 
   return (

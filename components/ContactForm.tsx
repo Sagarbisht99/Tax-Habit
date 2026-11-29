@@ -1,35 +1,25 @@
 "use client";
 
 import { useState } from "react";
+import { useContactMutation } from "./useContactMutation";
 
 export default function ContactForm() {
   const [sent, setSent] = useState(false);
-  const [pending, setPending] = useState(false);
-  const [error, setError] = useState("");
+  const mutation = useContactMutation("Contact page");
+  const errorMessage = mutation.error instanceof Error ? mutation.error.message : "";
 
   return (
     <form
-      onSubmit={async (event) => {
+      onSubmit={(event) => {
         event.preventDefault();
-        setPending(true);
-        setError("");
         const form = event.currentTarget;
         const data = Object.fromEntries(new FormData(form));
-        try {
-          const response = await fetch("/api/contact", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ ...data, source: "Contact page" }),
-          });
-          const result = await response.json();
-          if (!result.ok) throw new Error(result.error || "Something went wrong.");
-          setSent(true);
-          form.reset();
-        } catch (err) {
-          setError(err instanceof Error ? err.message : "Something went wrong.");
-        } finally {
-          setPending(false);
-        }
+        mutation.mutate(data, {
+          onSuccess: () => {
+            setSent(true);
+            form.reset();
+          },
+        });
       }}
       className="rounded-2xl border border-navy/10 bg-white p-6 shadow-sm sm:p-8"
     >
@@ -118,11 +108,15 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        className="mt-7 w-full rounded-[7px] bg-green py-3.5 text-[17px] font-semibold text-white transition hover:brightness-110 sm:w-auto sm:px-10"
+        disabled={mutation.isPending}
+        className="mt-7 w-full rounded-[7px] bg-green py-3.5 text-[17px] font-semibold text-white transition hover:brightness-110 disabled:opacity-60 sm:w-auto sm:px-10"
       >
-        Submit Your Inquiry
+        {mutation.isPending ? "Sending..." : "Submit Your Inquiry"}
       </button>
 
+      {errorMessage && (
+        <p role="alert" className="mt-4 text-[15px] font-medium text-red-600">{errorMessage}</p>
+      )}
       {sent && (
         <p role="status" className="mt-4 text-[16px] font-medium text-green">
           Thank you! We have received your inquiry and will get back to you within 24 hours.

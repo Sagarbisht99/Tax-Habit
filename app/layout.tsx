@@ -6,6 +6,7 @@ import WhatsAppButton from "../components/WhatsAppButton";
 import ServiceMarquee from "../components/ServiceMarquee";
 import PopupForm from "../components/PopupForm";
 import JsonLd from "../components/JsonLd";
+import Providers from "../components/Providers";
 import "./globals.css";
 
 const figtree = localFont({
@@ -125,12 +126,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full pb-11" suppressHydrationWarning>
         <JsonLd data={organizationSchema} />
         <JsonLd data={websiteSchema} />
-        {children}
-        <CallButton />
-        <WhatsAppButton />
-        <PopupForm />
-        <ChatWidget />
-        <ServiceMarquee />
+        <Providers>
+          {children}
+          <CallButton />
+          <WhatsAppButton />
+          <PopupForm />
+          <ChatWidget />
+          <ServiceMarquee />
+        </Providers>
       </body>
     </html>
   );

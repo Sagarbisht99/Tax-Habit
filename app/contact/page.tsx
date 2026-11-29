@@ -190,16 +190,16 @@ export default function ContactPage() {
             <h2 className="text-center text-[28px] font-bold text-navy sm:text-[34px]">Our Contact Details</h2>
             <div className="mt-9 grid grid-cols-1 gap-5 md:grid-cols-3">
               {contactCards.map((card) => (
-                <div key={card.title} className="flex items-center gap-4 rounded-xl border border-navy/10 bg-white p-5 shadow-sm">
+                <div key={card.title} className="flex min-w-0 items-center gap-4 rounded-xl border border-navy/10 bg-white p-5 shadow-sm">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green/10">
                     <svg viewBox="0 0 24 24" className="h-5 w-5 text-green" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <path d={card.icon} />
                     </svg>
                   </span>
-                  <div>
+                  <div className="min-w-0">
                     <h3 className="text-[15px] font-bold text-navy">{card.title}</h3>
                     {card.lines.map((line) => (
-                      <p key={line} className="text-[15px] text-[#444]">
+                      <p key={line} className="break-all text-[15px] text-[#444]">
                         {line}
                       </p>
                     ))}
