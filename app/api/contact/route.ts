@@ -56,9 +56,19 @@ export async function POST(request: Request) {
       auth: { user: smtpUser, pass: smtpPass },
     });
 
+    const recipients = (process.env.TO_EMAILS || process.env.CONTACT_EMAIL || smtpUser)
+      .split(",")
+      .map((value) => value.trim())
+      .filter(Boolean);
+    const cc = (process.env.CC_EMAIL || "")
+      .split(",")
+      .map((value) => value.trim())
+      .filter(Boolean);
+
     await transporter.sendMail({
       from: `"Tax Habit Advisory" <${smtpUser}>`,
-      to: process.env.CONTACT_EMAIL || smtpUser,
+      to: recipients,
+      cc: cc.length > 0 ? cc : undefined,
       replyTo: email,
       subject: `New enquiry: ${service} — ${name}`,
       html,
