@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useContactMutation } from "./useContactMutation";
+import { catalogServices } from "../lib/content";
 
 export default function ContactForm() {
   const [sent, setSent] = useState(false);
@@ -86,13 +87,18 @@ export default function ContactForm() {
           <span className="mb-2 block text-[15px] font-medium text-navy">
             Service <span className="text-green">*</span>
           </span>
-          <input
-            type="text"
+          <select
             name="service"
             required
-            placeholder="e.g. GST Filing, Company Registration"
+            defaultValue=""
             className="h-11 w-full rounded-lg border border-navy/15 bg-white px-4 text-[16px] outline-none transition focus:border-green focus:ring-2 focus:ring-green/20"
-          />
+          >
+            <option value="" disabled>Select a service</option>
+            {catalogServices.map((service) => (
+              <option key={service.slug} value={service.title}>{service.title}</option>
+            ))}
+            <option value="Other / Need guidance">Other / Need guidance</option>
+          </select>
         </label>
 
         <label className="sm:col-span-2">

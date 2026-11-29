@@ -159,7 +159,10 @@ export default function SiteHeader() {
               </Link>
               {link.links && (
                 <div className="mb-3 grid grid-cols-1 gap-1 border-l-2 border-green/30 pl-3">
-                  {link.links.map((item) => (
+                  {(link.label === "Services"
+                    ? link.links.filter((item) => item.href !== "/services").slice(0, 6)
+                    : link.links
+                  ).map((item) => (
                     <Link
                       key={item.label}
                       href={item.href}

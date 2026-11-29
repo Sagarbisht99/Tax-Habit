@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useContactMutation } from "./useContactMutation";
+import { catalogServices } from "../lib/content";
 
 export default function PopupForm() {
   const [open, setOpen] = useState(false);
@@ -35,16 +36,16 @@ export default function PopupForm() {
     <>
       {open && (
         <div
-          className="fixed inset-0 z-[80] flex items-center justify-center bg-navy/60 p-4 backdrop-blur-sm animate-fade-in"
+          className="fixed inset-0 z-[80] flex items-end justify-center bg-navy/60 p-3 backdrop-blur-sm animate-fade-in sm:items-center sm:p-4"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setOpen(false);
           }}
         >
-          <div className="animate-fade-up max-h-[88vh] w-full max-w-[440px] overflow-y-auto rounded-2xl bg-white shadow-2xl">
-            <div className="flex items-start justify-between rounded-t-2xl bg-navy p-6 text-white">
+          <div className="animate-fade-up max-h-[92dvh] w-full max-w-[440px] overflow-y-auto rounded-2xl bg-white shadow-2xl">
+            <div className="flex items-start justify-between rounded-t-2xl bg-navy p-4 text-white sm:p-5">
               <div>
-                <h2 className="text-[22px] font-bold">Get A Free Quote!</h2>
-                <p className="mt-1 text-[14px] text-white/70">Tell us what you need — we&apos;ll call you back.</p>
+                <h2 className="text-[19px] font-bold sm:text-[22px]">Get A Free Quote!</h2>
+                <p className="mt-0.5 text-[13px] text-white/70">Tell us what you need — we&apos;ll call you back.</p>
               </div>
               <button
                 type="button"
@@ -70,14 +71,14 @@ export default function PopupForm() {
                   },
                 });
               }}
-              className="space-y-4 p-6"
+              className="space-y-3 p-4 sm:space-y-4 sm:p-6"
             >
               <label className="block">
                 <span className="mb-1.5 block text-[14px] font-medium text-navy">Full Name <span className="text-green">*</span></span>
                 <input type="text" name="name" required placeholder="Enter your full name" className="h-10 w-full rounded-lg border border-navy/15 px-3 text-[15px] outline-none transition focus:border-green focus:ring-2 focus:ring-green/20" />
               </label>
 
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
                 <label className="block">
                   <span className="mb-1.5 block text-[14px] font-medium text-navy">Business Email <span className="text-green">*</span></span>
                   <input type="email" name="email" required placeholder="Enter your business email" className="h-10 w-full rounded-lg border border-navy/15 px-3 text-[15px] outline-none transition focus:border-green focus:ring-2 focus:ring-green/20" />
@@ -92,19 +93,25 @@ export default function PopupForm() {
                 </label>
                 <label className="block">
                   <span className="mb-1.5 block text-[14px] font-medium text-navy">Service <span className="text-green">*</span></span>
-                  <input type="text" name="service" required placeholder="e.g. GST Filing, Company Registration" className="h-10 w-full rounded-lg border border-navy/15 px-3 text-[15px] outline-none transition focus:border-green focus:ring-2 focus:ring-green/20" />
+                  <select name="service" required defaultValue="" className="h-10 w-full rounded-lg border border-navy/15 bg-white px-3 text-[15px] outline-none transition focus:border-green focus:ring-2 focus:ring-green/20">
+                    <option value="" disabled>Select a service</option>
+                    {catalogServices.map((service) => (
+                      <option key={service.slug} value={service.title}>{service.title}</option>
+                    ))}
+                    <option value="Other / Need guidance">Other / Need guidance</option>
+                  </select>
                 </label>
               </div>
 
               <label className="block">
                 <span className="mb-1.5 block text-[14px] font-medium text-navy">Message (optional)</span>
-                <textarea name="message" rows={3} placeholder="Tell us briefly about your requirement" className="w-full rounded-lg border border-navy/15 px-3 py-2.5 text-[15px] outline-none transition focus:border-green focus:ring-2 focus:ring-green/20" />
+                <textarea name="message" rows={2} placeholder="Tell us briefly about your requirement" className="w-full rounded-lg border border-navy/15 px-3 py-2 text-[15px] outline-none transition focus:border-green focus:ring-2 focus:ring-green/20" />
               </label>
 
               <button
                 type="submit"
                 disabled={mutation.isPending}
-                className="w-full rounded-[7px] bg-green py-3 text-[16px] font-semibold text-white transition hover:brightness-110 disabled:opacity-60"
+                className="w-full rounded-[7px] bg-green py-2.5 text-[15px] font-semibold text-white transition hover:brightness-110 disabled:opacity-60 sm:py-3 sm:text-[16px]"
               >
                 {mutation.isPending ? "Sending..." : "Request Callback"}
               </button>
