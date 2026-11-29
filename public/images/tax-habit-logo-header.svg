@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-label="Tax Habit">
+  <g transform="translate(-44 -8) scale(0.16)">
+    <!-- Outer shield -->
+    <path d="M600 55 L935 188 L906 610 Q892 700 600 862 Q308 700 294 610 L265 188 Z" fill="#0B2B5C"/>
+    <!-- Green shield -->
+    <path d="M600 118 L882 232 L856 588 Q843 660 600 792 Q357 660 344 588 L318 232 Z" fill="#009B2E"/>
+    <!-- White shield -->
+    <path d="M600 152 L858 253 L834 578 Q821 646 600 764 Q379 646 366 578 L342 253 Z" fill="#FFFFFF"/>
+    <!-- Calendar rings -->
+    <rect x="478" y="236" width="48" height="110" rx="24" fill="#0B2B5C"/>
+    <rect x="490" y="248" width="24" height="78" rx="12" fill="#FFFFFF"/>
+    <rect x="674" y="236" width="48" height="110" rx="24" fill="#0B2B5C"/>
+    <rect x="686" y="248" width="24" height="78" rx="12" fill="#FFFFFF"/>
+    <!-- Calendar body -->
+    <rect x="392" y="292" width="416" height="352" rx="38" fill="#FFFFFF" stroke="#0B2B5C" stroke-width="28"/>
+    <path d="M392 330 Q392 292 430 292 L770 292 Q808 292 808 330 L808 382 L392 382 Z" fill="#0B2B5C"/>
+    <!-- Grid -->
+    <g fill="#009B2E">
+      <rect x="492" y="418" width="46" height="46" rx="6"/>
+      <rect x="570" y="418" width="46" height="46" rx="6"/>
+      <rect x="648" y="418" width="46" height="46" rx="6"/>
+      <rect x="648" y="496" width="46" height="46" rx="6"/>
+      <rect x="648" y="574" width="46" height="46" rx="6"/>
+      <rect x="570" y="574" width="46" height="46" rx="6"/>
+      <rect x="492" y="574" width="46" height="46" rx="6"/>
+    </g>
+    <g fill="#0B2B5C">
+      <rect x="414" y="496" width="46" height="46" rx="6"/>
+      <rect x="414" y="574" width="46" height="46" rx="6"/>
+    </g>
+    <!-- Check -->
+    <path d="M432 522 L522 612 L772 372" fill="none" stroke="#FFFFFF" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M432 522 L522 612 L772 372" fill="none" stroke="#009B2E" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="176" y="109" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">
+    <tspan fill="#0B2B5C">Tax </tspan><tspan fill="#009B2E">Habit</tspan>
+  </text>
+</svg>

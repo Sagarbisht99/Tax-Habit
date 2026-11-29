@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CA Wala assistant">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2B5C"/>
+      <stop offset="1" stop-color="#009B2E"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#bg)"/>
+  <!-- antenna -->
+  <circle cx="32" cy="8" r="3.4" fill="#FFFFFF"/>
+  <path d="M32 11v7" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- side ears -->
+  <rect x="10" y="28" width="8" height="14" rx="4" fill="#FFFFFF"/>
+  <rect x="46" y="28" width="8" height="14" rx="4" fill="#FFFFFF"/>
+  <!-- face -->
+  <rect x="15" y="17" width="34" height="29" rx="12" fill="#FFFFFF"/>
+  <!-- eyes -->
+  <circle cx="25.5" cy="29" r="3.1" fill="#0B2B5C"/>
+  <circle cx="38.5" cy="29" r="3.1" fill="#0B2B5C"/>
+  <!-- smile -->
+  <path d="M26 37q6 5 12 0" stroke="#009B2E" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- shoulders / tie -->
+  <path d="M19 52q13-8 26 0" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M32 49l-3 4 3 4 3-4z" fill="#FFFFFF"/>
+</svg>

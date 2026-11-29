@@ -1,0 +1,1136 @@
+{
+  "services": [
+    {
+      "id": "gst-return-filing",
+      "title": "GST Return Filing",
+      "description": "Accurate monthly and quarterly GST returns — GSTR-1, GSTR-3B, CMP-08 and annual returns, filed on time, every time.",
+      "icon": "/images/service-bookkeeping.svg",
+      "variant": "navy",
+      "category": "core",
+      "featured": true,
+      "href": "#quote"
+    },
+    {
+      "id": "gst-registration",
+      "title": "GST Registration",
+      "description": "New GST registration, amendments, LUT and cancellation support for startups, MSMEs and growing businesses across India.",
+      "icon": "/images/service-setup.svg",
+      "variant": "green",
+      "category": "core",
+      "featured": true,
+      "href": "#quote"
+    },
+    {
+      "id": "itr-filing",
+      "title": "Income Tax Return (ITR)",
+      "description": "ITR filing for individuals, freelancers, companies and LLPs with expert advice on deductions and tax savings.",
+      "icon": "/images/service-cpas.svg",
+      "variant": "navy",
+      "category": "core",
+      "featured": true,
+      "href": "#quote"
+    },
+    {
+      "id": "tds-return-filing",
+      "title": "TDS Return Filing",
+      "description": "Timely TDS deposits, quarterly returns, Form 16 and Form 16A generation with complete reconciliation support.",
+      "icon": "/images/service-payroll.svg",
+      "variant": "green",
+      "category": "core",
+      "featured": true,
+      "href": "#quote"
+    },
+    {
+      "id": "bookkeeping-accounts",
+      "title": "Bookkeeping & Accounts",
+      "description": "Digital bookkeeping, ledger maintenance, bank reconciliation and monthly financial statements for your business.",
+      "icon": "/images/service-payable.svg",
+      "variant": "navy",
+      "category": "core",
+      "featured": true,
+      "href": "#quote"
+    },
+    {
+      "id": "company-incorporation",
+      "title": "Company Incorporation",
+      "description": "Private Limited, LLP and OPC registration along with ROC compliance, PAN, TAN and other business registrations.",
+      "icon": "/images/service-indirect.svg",
+      "variant": "green",
+      "category": "core",
+      "featured": true,
+      "href": "#quote"
+    },
+    {
+      "id": "business-registration",
+      "title": "Business Registration",
+      "description": "Company incorporation, LLP, partnership and startup registrations across Delhi and India.",
+      "icon": "/images/service-bookkeeping.svg",
+      "variant": "navy",
+      "category": "business",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "tax-compliance",
+      "title": "Tax Compliance",
+      "description": "Income Tax, GST, TDS and TCS filing and reconciliation support for businesses of all sizes.",
+      "icon": "/images/service-cpas.svg",
+      "variant": "green",
+      "category": "business",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "corporate-compliance",
+      "title": "Corporate Compliance",
+      "description": "RoC, MCA and event-based statutory filing assistance for companies and LLPs.",
+      "icon": "/images/service-indirect.svg",
+      "variant": "navy",
+      "category": "business",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "financial-documentation",
+      "title": "Financial Documentation",
+      "description": "Project reports, CMA data, valuation and funding documentation for banks and investors.",
+      "icon": "/images/service-payable.svg",
+      "variant": "green",
+      "category": "business",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "business-consultancy",
+      "title": "Business Consultancy",
+      "description": "Practical guidance on registrations, compliance and your day-to-day business requirements.",
+      "icon": "/images/service-payroll.svg",
+      "variant": "navy",
+      "category": "business",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "roc-mca-compliance",
+      "title": "ROC & MCA Compliance",
+      "description": "Annual returns, director KYC and other ROC/MCA statutory filings handled on time.",
+      "icon": "/images/service-indirect.svg",
+      "variant": "green",
+      "category": "extra",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "tax-consultation",
+      "title": "Tax Consultation",
+      "description": "Expert advice on tax planning, deductions and compliance for individuals and businesses.",
+      "icon": "/images/service-cpas.svg",
+      "variant": "navy",
+      "category": "extra",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "payroll-support",
+      "title": "Payroll Support",
+      "description": "Salary processing, payslips and statutory payroll compliance for your team.",
+      "icon": "/images/service-payroll.svg",
+      "variant": "green",
+      "category": "extra",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "audit-support",
+      "title": "Audit Support",
+      "description": "Audit preparation, documentation and reconciliation support for businesses and firms.",
+      "icon": "/images/service-bookkeeping.svg",
+      "variant": "navy",
+      "category": "extra",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "trademark-registration",
+      "title": "Trademark Registration",
+      "description": "Protect your brand name and identity with end-to-end trademark filing support.",
+      "icon": "/images/service-setup.svg",
+      "variant": "green",
+      "category": "extra",
+      "featured": false,
+      "href": "/contact"
+    },
+    {
+      "id": "msme-registration",
+      "title": "MSME / Udyam Registration",
+      "description": "Udyam registration assistance to help your business access schemes and benefits.",
+      "icon": "/images/service-cpas.svg",
+      "variant": "navy",
+      "category": "extra",
+      "featured": false,
+      "href": "/contact"
+    }
+  ],
+  "blogPosts": [
+    {
+      "slug": "gst-return-filing-guide",
+      "title": "A Complete Guide to GST Return Filing in India",
+      "excerpt": "Understand which GST returns apply to your business, their due dates, and how to file them accurately every month.",
+      "category": "GST",
+      "date": "12 Nov 2026",
+      "readTime": "6 min read",
+      "image": "/images/blog/gst-return-filing-guide.jpg",
+      "content": [
+        "GST return filing is one of the most important recurring compliance obligations for Indian businesses. The return you file depends on your turnover, business type and whether you are registered under the regular scheme or the composition scheme.",
+        "Regular taxpayers typically file GSTR-1 for outward supplies and GSTR-3B for summary returns on a monthly or quarterly basis. Businesses opting for the QRMP scheme can file CMP-08 and a quarterly GSTR-1, while composition dealers file GSTR-4 annually.",
+        "Accurate filing starts with organized records — purchase invoices, sales invoices, e-way bills and input tax credit reconciliation. Matching your purchase register with the GST portal helps avoid notices and ensures you claim the credit you are eligible for.",
+        "At Tax Habit, our team prepares, reviews and files GST returns on time, so you can focus on running your business without worrying about deadlines."
+      ]
+    },
+    {
+      "slug": "gst-registration-process",
+      "title": "GST Registration: Documents, Process & Timeline",
+      "excerpt": "A step-by-step look at registering your business for GST, the documents you need, and common mistakes to avoid.",
+      "category": "GST",
+      "date": "05 Nov 2026",
+      "readTime": "5 min read",
+      "image": "/images/blog/gst-registration-process.jpg",
+      "content": [
+        "GST registration gives your business a unique GSTIN and allows you to collect tax, claim input tax credit and operate across state lines. Most businesses crossing the prescribed turnover limit must register, while others can opt in voluntarily.",
+        "The documents usually required include PAN, proof of business registration, address proof, bank account details, digital signature and passport-size photographs of the authorised signatory. For proprietorships and partnerships, additional identity documents may be needed.",
+        "The application is filed on the GST portal, followed by verification of documents. A common cause of delay is a mismatch between address proof and registration details, so it is worth checking everything carefully before submission.",
+        "Our team handles the entire process — from document preparation to follow-up — and typically completes registrations within a few working days."
+      ]
+    },
+    {
+      "slug": "itr-filing-checklist",
+      "title": "ITR Filing 2026: Documents Checklist for Individuals & Businesses",
+      "excerpt": "Everything you need before you start — Form 16, bank statements, investment proofs and more — in one simple checklist.",
+      "category": "Income Tax",
+      "date": "28 Oct 2026",
+      "readTime": "7 min read",
+      "image": "/images/hero-laptop-woman.png",
+      "content": [
+        "Filing your income tax return on time avoids late fees and makes it easier to carry forward losses or claim refunds. The first step is gathering the right documents before you begin.",
+        "Salaried individuals should keep Form 16, salary slips and bank statements ready. Business owners and professionals additionally need profit and loss statements, balance sheets, GST summaries and details of tax payments.",
+        "Investment proofs such as life insurance premiums, PPF contributions, ELSS investments and home loan interest certificates help you claim deductions under the applicable sections of the Income Tax Act.",
+        "Once your documents are ready, a tax professional can help choose the correct ITR form, reconcile income with Form 26AS and file accurately the first time."
+      ]
+    },
+    {
+      "slug": "tds-returns-explained",
+      "title": "TDS Returns Explained: Due Dates, Forms and Compliance",
+      "excerpt": "A simple explanation of TDS deposits, quarterly returns, Form 16 and the reconciliation every business should do.",
+      "category": "TDS",
+      "date": "18 Oct 2026",
+      "readTime": "5 min read",
+      "image": "/images/blog/tds-returns-explained.jpg",
+      "content": [
+        "Tax Deducted at Source (TDS) applies when payments such as salary, rent, professional fees or contractor charges cross the prescribed thresholds. Businesses must deposit the tax and file quarterly returns.",
+        "Different forms cover different payments — for example, Form 24Q for salary, Form 26Q for other than salary, and Form 27Q for payments to non-residents. Each form has its own due dates in the quarter following the payment.",
+        "Reconciling the tax deposited with Form 26AS and the TDS certificates issued to deductees is essential. Mismatches can lead to notices and to your deductees facing problems while filing their own returns.",
+        "Tax Habit manages TDS deposits, return filing and Form 16/16A generation so that your compliance stays on track all year."
+      ]
+    },
+    {
+      "slug": "input-tax-credit-tips",
+      "title": "5 Practical Ways to Maximise Your Input Tax Credit",
+      "excerpt": "Small process improvements that help you claim more credit and avoid losing it at the time of GST filing.",
+      "category": "GST",
+      "date": "08 Oct 2026",
+      "readTime": "4 min read",
+      "image": "/images/blog/input-tax-credit-tips.jpg",
+      "content": [
+        "Input Tax Credit (ITC) allows businesses to reduce the GST they pay on sales by the tax already paid on purchases. Claiming it fully requires discipline throughout the month, not just at filing time.",
+        "First, make sure every supplier invoice is uploaded by your vendor and appears in your GSTR-2B. Second, reconcile your purchase register with the portal every month so that mismatches are resolved before the return deadline.",
+        "Third, keep an eye on the time limit for claiming credit. Fourth, avoid claiming credit on blocked items such as personal expenses. Fifth, maintain proper records for inputs used in exempt and taxable supplies.",
+        "A simple monthly reconciliation process can make a meaningful difference to your working capital over a financial year."
+      ]
+    },
+    {
+      "slug": "bookkeeping-for-msmes",
+      "title": "Why Bookkeeping Matters for Indian MSMEs",
+      "excerpt": "Clean books make compliance easier, improve cash-flow visibility and help you make better business decisions.",
+      "category": "Bookkeeping",
+      "date": "22 Sep 2026",
+      "readTime": "5 min read",
+      "image": "/images/blog/bookkeeping-for-msmes.jpg",
+      "content": [
+        "For an MSME, bookkeeping is more than a compliance task. It is the foundation for knowing whether the business is profitable and where cash is being spent.",
+        "Maintained books make GST and income tax filing faster and more accurate. They also help you track receivables, manage suppliers and prepare financial statements whenever a bank or investor asks for them.",
+        "Outsourcing bookkeeping to a professional team is often more affordable than hiring a full-time accountant, and it gives you access to up-to-date reporting without the overhead.",
+        "At Tax Habit, we combine digital tools with experienced accountants to keep your books clean and your compliance current."
+      ]
+    },
+    {
+      "slug": "how-to-choose-business-consultant",
+      "title": "How to Choose the Right Business Consultant in India",
+      "excerpt": "Selecting the right business consultant can shape how smoothly your company handles taxation, compliance and growth. Here is what to look for.",
+      "category": "Business Consultancy",
+      "date": "06 Sep 2026",
+      "readTime": "5 min read",
+      "image": "/images/blog/how-to-choose-business-consultant.jpg",
+      "content": [
+        "Choosing the right business consultant can shape how smoothly your company handles taxation, compliance and growth. Start by checking their experience with businesses like yours.",
+        "Look for a team that explains processes clearly, shares realistic timelines and gives you a written scope of work before you engage them.",
+        "Ask about their support after filing — notices, queries and follow-up requirements are where a good consultant proves their value.",
+        "At Tax Habit Advisory, we share a clear checklist and quote before work begins, so you always know what to expect."
+      ]
+    },
+    {
+      "slug": "cloud-bookkeeping-guide",
+      "title": "How Cloud Bookkeeping Saves Time for Small Businesses",
+      "excerpt": "Automated bank feeds, faster reconciliation and always-current reports mean less admin and better decisions for small business owners.",
+      "category": "Bookkeeping",
+      "date": "30 Aug 2026",
+      "readTime": "4 min read",
+      "image": "/images/blog/cloud-bookkeeping-guide.jpg",
+      "content": [
+        "Cloud bookkeeping keeps your records updated in real time and removes the need to chase physical documents at the end of the month.",
+        "Automatic bank feeds, faster reconciliation and always-current reports mean less admin and better decisions for small business owners.",
+        "Choose a tool that works for your business size and make sure your accountant is comfortable with it.",
+        "Tax Habit Advisory works with Tally, QuickBooks, Xero and Zoho Books to keep your books clean and compliant."
+      ]
+    },
+    {
+      "slug": "tcs-under-gst-basics",
+      "title": "Understanding TCS Under GST: The Basics",
+      "excerpt": "A simple explanation of Tax Collected at Source under GST, when it applies and how it affects your compliance.",
+      "category": "GST",
+      "date": "22 Aug 2026",
+      "readTime": "4 min read",
+      "image": "/images/tax-banner.webp",
+      "content": [
+        "Tax Collected at Source (TCS) under GST applies when a seller collects tax from a buyer on specified supplies. It is a small but important part of GST compliance.",
+        "TCS is usually collected on e-commerce supplies and certain categories notified by the government. The seller deposits it with the department and reflects it in the GST return.",
+        "Buyers can typically claim credit for the TCS collected, so accurate reconciliation between purchase records and the portal matters.",
+        "Our team handles TCS calculations, deposits and return reporting as part of the wider GST compliance process."
+      ]
+    },
+    {
+      "slug": "digital-signature-certificate-guide",
+      "title": "Digital Signature Certificate: Why Your Business Needs One",
+      "excerpt": "From company incorporation to GST and MCA filings, a Digital Signature Certificate is now a basic business requirement.",
+      "category": "Compliance",
+      "date": "14 Aug 2026",
+      "readTime": "4 min read",
+      "image": "/images/blog/digital-signature-certificate-guide.jpg",
+      "content": [
+        "A Digital Signature Certificate (DSC) is used to sign electronic documents and file statutory forms on portals such as MCA and the income tax website.",
+        "Directors, authorised signatories and professionals typically need a DSC for company incorporation, annual filings and several GST-related submissions.",
+        "Applying for a DSC requires identity and address proof, and the applicant usually has to complete a video verification process.",
+        "Tax Habit Advisory assists with obtaining and managing DSCs so your filings are never delayed."
+      ]
+    }
+  ],
+  "catalogServices": [
+    {
+      "id": "gst-consultancy-compliance",
+      "slug": "gst-consultancy-compliance",
+      "number": 1,
+      "title": "GST Consultancy & Compliance",
+      "description": "Comprehensive GST services for businesses, traders, manufacturers and other organisations.",
+      "image": "/images/services/gst-consultancy-compliance.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/gst-consultancy-compliance",
+      "price": "₹999",
+      "priceUnit": "one-time",
+      "includes": [
+        "Complete review of your gst consultancy & compliance requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is GST Consultancy & Compliance?",
+          "answer": "Comprehensive GST services for businesses, traders, manufacturers and other organisations."
+        },
+        {
+          "question": "Who should opt for GST Consultancy & Compliance?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does GST Consultancy & Compliance cost?",
+          "answer": "Starting price is ₹999 (one-time). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "income-tax-consultancy-compliance",
+      "slug": "income-tax-consultancy-compliance",
+      "number": 2,
+      "title": "Income Tax Consultancy & Compliance",
+      "description": "Complete assistance with income tax related matters under the Income Tax Act.",
+      "image": "/images/services/income-tax-consultancy-compliance.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/income-tax-consultancy-compliance",
+      "price": "₹799",
+      "priceUnit": "per return",
+      "includes": [
+        "Complete review of your income tax consultancy & compliance requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Income Tax Consultancy & Compliance?",
+          "answer": "Complete assistance with income tax related matters under the Income Tax Act."
+        },
+        {
+          "question": "Who should opt for Income Tax Consultancy & Compliance?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Income Tax Consultancy & Compliance cost?",
+          "answer": "Starting price is ₹799 (per return). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "bookkeeping-financial-management",
+      "slug": "bookkeeping-financial-management",
+      "number": 3,
+      "title": "Bookkeeping & Financial Management",
+      "description": "Organised financial records and accounting support for growing businesses.",
+      "image": "/images/services/bookkeeping-financial-management.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/bookkeeping-financial-management",
+      "price": "₹499",
+      "priceUnit": "per month",
+      "includes": [
+        "Complete review of your bookkeeping & financial management requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Bookkeeping & Financial Management?",
+          "answer": "Organised financial records and accounting support for growing businesses."
+        },
+        {
+          "question": "Who should opt for Bookkeeping & Financial Management?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Bookkeeping & Financial Management cost?",
+          "answer": "Starting price is ₹499 (per month). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "company-incorporation-business-registration",
+      "slug": "company-incorporation-business-registration",
+      "number": 4,
+      "title": "Company Incorporation & Business Registration",
+      "description": "Start your business with the appropriate legal structure and registration support.",
+      "image": "/images/services/company-incorporation-business-registration.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/company-incorporation-business-registration",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your company incorporation & business registration requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Company Incorporation & Business Registration?",
+          "answer": "Start your business with the appropriate legal structure and registration support."
+        },
+        {
+          "question": "Who should opt for Company Incorporation & Business Registration?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Company Incorporation & Business Registration cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "tds-tcs-under-income-tax",
+      "slug": "tds-tcs-under-income-tax",
+      "number": 5,
+      "title": "TDS & TCS Under Income Tax",
+      "description": "Assistance with tax deduction and collection requirements under income tax.",
+      "image": "/images/services/tds-tcs-under-income-tax.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/tds-tcs-under-income-tax",
+      "price": "₹499",
+      "priceUnit": "per quarter",
+      "includes": [
+        "Complete review of your tds & tcs under income tax requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is TDS & TCS Under Income Tax?",
+          "answer": "Assistance with tax deduction and collection requirements under income tax."
+        },
+        {
+          "question": "Who should opt for TDS & TCS Under Income Tax?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does TDS & TCS Under Income Tax cost?",
+          "answer": "Starting price is ₹499 (per quarter). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "tds-tcs-under-gst",
+      "slug": "tds-tcs-under-gst",
+      "number": 6,
+      "title": "TDS & TCS Under GST",
+      "description": "Assistance with GST provisions relating to Tax Deducted at Source.",
+      "image": "/images/services/tds-tcs-under-gst.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/tds-tcs-under-gst",
+      "price": "₹499",
+      "priceUnit": "per quarter",
+      "includes": [
+        "Complete review of your tds & tcs under gst requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is TDS & TCS Under GST?",
+          "answer": "Assistance with GST provisions relating to Tax Deducted at Source."
+        },
+        {
+          "question": "Who should opt for TDS & TCS Under GST?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does TDS & TCS Under GST cost?",
+          "answer": "Starting price is ₹499 (per quarter). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "roc-filing-mca-compliance",
+      "slug": "roc-filing-mca-compliance",
+      "number": 7,
+      "title": "RoC Filing & MCA Compliance",
+      "description": "Ongoing corporate compliance and regulatory filing assistance.",
+      "image": "/images/services/roc-filing-mca-compliance.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/roc-filing-mca-compliance",
+      "price": "Custom quote",
+      "priceUnit": "per year",
+      "includes": [
+        "Complete review of your roc filing & mca compliance requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is RoC Filing & MCA Compliance?",
+          "answer": "Ongoing corporate compliance and regulatory filing assistance."
+        },
+        {
+          "question": "Who should opt for RoC Filing & MCA Compliance?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does RoC Filing & MCA Compliance cost?",
+          "answer": "Starting price is Custom quote (per year). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "partnership-act-firm-compliance",
+      "slug": "partnership-act-firm-compliance",
+      "number": 8,
+      "title": "Partnership Act & Firm Compliance",
+      "description": "Registration and regulatory assistance for partnership firms.",
+      "image": "/images/services/partnership-act-firm-compliance.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/partnership-act-firm-compliance",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your partnership act & firm compliance requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Partnership Act & Firm Compliance?",
+          "answer": "Registration and regulatory assistance for partnership firms."
+        },
+        {
+          "question": "Who should opt for Partnership Act & Firm Compliance?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Partnership Act & Firm Compliance cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "ngo-trust-nonprofit-consultancy",
+      "slug": "ngo-trust-nonprofit-consultancy",
+      "number": 9,
+      "title": "NGO, Trust & Non-Profit Consultancy",
+      "description": "Registration and compliance support for NGOs and non-profit organisations.",
+      "image": "/images/services/ngo-trust-nonprofit-consultancy.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/ngo-trust-nonprofit-consultancy",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your ngo, trust & non-profit consultancy requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is NGO, Trust & Non-Profit Consultancy?",
+          "answer": "Registration and compliance support for NGOs and non-profit organisations."
+        },
+        {
+          "question": "Who should opt for NGO, Trust & Non-Profit Consultancy?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does NGO, Trust & Non-Profit Consultancy cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "company-valuation-funding-shareholding",
+      "slug": "company-valuation-funding-shareholding",
+      "number": 10,
+      "title": "Company Valuation, Funding & Shareholding",
+      "description": "Financial and corporate documentation support for companies.",
+      "image": "/images/services/company-valuation-funding-shareholding.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/company-valuation-funding-shareholding",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your company valuation, funding & shareholding requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Company Valuation, Funding & Shareholding?",
+          "answer": "Financial and corporate documentation support for companies."
+        },
+        {
+          "question": "Who should opt for Company Valuation, Funding & Shareholding?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Company Valuation, Funding & Shareholding cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "ecommerce-business-consultancy",
+      "slug": "ecommerce-business-consultancy",
+      "number": 11,
+      "title": "E-Commerce Business Consultancy",
+      "description": "Business setup and compliance assistance for online sellers.",
+      "image": "/images/services/ecommerce-business-consultancy.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/ecommerce-business-consultancy",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your e-commerce business consultancy requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is E-Commerce Business Consultancy?",
+          "answer": "Business setup and compliance assistance for online sellers."
+        },
+        {
+          "question": "Who should opt for E-Commerce Business Consultancy?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does E-Commerce Business Consultancy cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "iso-certification-consultancy",
+      "slug": "iso-certification-consultancy",
+      "number": 12,
+      "title": "ISO Certification Consultancy",
+      "description": "Documentation and implementation assistance for businesses.",
+      "image": "/images/services/iso-certification-consultancy.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/iso-certification-consultancy",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your iso certification consultancy requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is ISO Certification Consultancy?",
+          "answer": "Documentation and implementation assistance for businesses."
+        },
+        {
+          "question": "Who should opt for ISO Certification Consultancy?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does ISO Certification Consultancy cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "startup-india-registration-consultancy",
+      "slug": "startup-india-registration-consultancy",
+      "number": 13,
+      "title": "Startup India Registration & Consultancy",
+      "description": "Assistance for entrepreneurs and eligible startups seeking recognition.",
+      "image": "/images/services/startup-india-registration-consultancy.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/startup-india-registration-consultancy",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your startup india registration & consultancy requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Startup India Registration & Consultancy?",
+          "answer": "Assistance for entrepreneurs and eligible startups seeking recognition."
+        },
+        {
+          "question": "Who should opt for Startup India Registration & Consultancy?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Startup India Registration & Consultancy cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "msme-udyam-registration",
+      "slug": "msme-udyam-registration",
+      "number": 14,
+      "title": "MSME / Udyam Registration",
+      "description": "Registration and compliance assistance for Micro, Small and Medium Enterprises.",
+      "image": "/images/services/msme-udyam-registration.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/msme-udyam-registration",
+      "price": "₹999",
+      "priceUnit": "one-time",
+      "includes": [
+        "Complete review of your msme / udyam registration requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is MSME / Udyam Registration?",
+          "answer": "Registration and compliance assistance for Micro, Small and Medium Enterprises."
+        },
+        {
+          "question": "Who should opt for MSME / Udyam Registration?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does MSME / Udyam Registration cost?",
+          "answer": "Starting price is ₹999 (one-time). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "bank-loan-financial-documentation",
+      "slug": "bank-loan-financial-documentation",
+      "number": 15,
+      "title": "Bank Loan & Financial Documentation",
+      "description": "Financial documentation and project preparation support for loan applications.",
+      "image": "/images/services/bank-loan-financial-documentation.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/bank-loan-financial-documentation",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your bank loan & financial documentation requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Bank Loan & Financial Documentation?",
+          "answer": "Financial documentation and project preparation support for loan applications."
+        },
+        {
+          "question": "Who should opt for Bank Loan & Financial Documentation?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Bank Loan & Financial Documentation cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "digital-signature-certificate",
+      "slug": "digital-signature-certificate",
+      "number": 16,
+      "title": "Digital Signature Certificate (DSC)",
+      "description": "Assistance with obtaining and managing Digital Signature Certificates.",
+      "image": "/images/services/digital-signature-certificate.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/digital-signature-certificate",
+      "price": "₹499",
+      "priceUnit": "one-time",
+      "includes": [
+        "Complete review of your digital signature certificate (dsc) requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Digital Signature Certificate (DSC)?",
+          "answer": "Assistance with obtaining and managing Digital Signature Certificates."
+        },
+        {
+          "question": "Who should opt for Digital Signature Certificate (DSC)?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Digital Signature Certificate (DSC) cost?",
+          "answer": "Starting price is ₹499 (one-time). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "trademark-registration-intellectual-property",
+      "slug": "trademark-registration-intellectual-property",
+      "number": 17,
+      "title": "Trademark Registration & Intellectual Property",
+      "description": "Protect your business identity, brand name and intellectual property.",
+      "image": "/images/services/trademark-registration-intellectual-property.jpg",
+      "variant": "navy",
+      "category": "catalog",
+      "href": "/services/trademark-registration-intellectual-property",
+      "price": "₹1,999",
+      "priceUnit": "one-time",
+      "includes": [
+        "Complete review of your trademark registration & intellectual property requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Trademark Registration & Intellectual Property?",
+          "answer": "Protect your business identity, brand name and intellectual property."
+        },
+        {
+          "question": "Who should opt for Trademark Registration & Intellectual Property?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Trademark Registration & Intellectual Property cost?",
+          "answer": "Starting price is ₹1,999 (one-time). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    },
+    {
+      "id": "import-export-consultancy-compliance",
+      "slug": "import-export-consultancy-compliance",
+      "number": 18,
+      "title": "Import Export Consultancy & Compliance",
+      "description": "Business registration and regulatory assistance for importers and exporters.",
+      "image": "/images/services/import-export-consultancy-compliance.jpg",
+      "variant": "green",
+      "category": "catalog",
+      "href": "/services/import-export-consultancy-compliance",
+      "price": "Custom quote",
+      "priceUnit": "per project",
+      "includes": [
+        "Complete review of your import export consultancy & compliance requirements",
+        "Document checklist and preparation support",
+        "Filing and follow-up handled by our experts",
+        "Regular status updates until completion",
+        "Guidance on future compliance requirements"
+      ],
+      "faqs": [
+        {
+          "question": "What is Import Export Consultancy & Compliance?",
+          "answer": "Business registration and regulatory assistance for importers and exporters."
+        },
+        {
+          "question": "Who should opt for Import Export Consultancy & Compliance?",
+          "answer": "Startups, traders, manufacturers, service providers, MSMEs and companies across India can benefit from this service. Share your business details and we will suggest the right scope."
+        },
+        {
+          "question": "What documents will I need to share?",
+          "answer": "Basic documents include PAN, business registration proof, address proof and relevant financial records. We share a complete, service-specific checklist once you get in touch."
+        },
+        {
+          "question": "How long does it usually take?",
+          "answer": "Timelines depend on the scope of work and how quickly documents are shared. Most assignments are completed within a few working days to a few weeks."
+        },
+        {
+          "question": "What does Import Export Consultancy & Compliance cost?",
+          "answer": "Starting price is Custom quote (per project). The final quote depends on your business size, transaction volume and exact scope — confirmed before work begins."
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Years of Experience"
+    },
+    {
+      "value": "850+",
+      "label": "Businesses Served"
+    },
+    {
+      "value": "20+",
+      "label": "Service Categories"
+    },
+    {
+      "value": "100%",
+      "label": "Online Service Coverage"
+    }
+  ],
+  "generalFaqs": [
+    {
+      "question": "Which services does Tax Habit Advisory offer?",
+      "answer": "We offer GST filing and registration, income tax returns, TDS and TCS filings, bookkeeping, company incorporation, ROC/MCA compliance, business consultancy and many more services across India."
+    },
+    {
+      "question": "Do you serve businesses outside Delhi?",
+      "answer": "Yes. We serve clients across Entire Delhi, Delhi NCR and other cities in India through online consultations, digital documentation and remote coordination."
+    },
+    {
+      "question": "What is the starting price for GST filing?",
+      "answer": "GST return filing starts at ₹999. Individual ITR starts at ₹499. Final pricing depends on your business size and scope, and is confirmed before work begins."
+    },
+    {
+      "question": "How long does GST registration take?",
+      "answer": "GST registration usually takes a few working days once all required documents are shared. We handle filing and follow-up with the department on your behalf."
+    },
+    {
+      "question": "Is my data safe with Tax Habit Advisory?",
+      "answer": "Yes. All documents and business information shared with us are kept confidential and used only to deliver the requested service."
+    },
+    {
+      "question": "Can I get a quote before starting?",
+      "answer": "Absolutely. Share your requirement through the Contact page and our team will send a clear scope, document checklist and quote before any work begins."
+    },
+    {
+      "question": "Do you provide support after filing?",
+      "answer": "Yes. We assist with notices, queries and follow-up requirements within the agreed scope, and keep you informed at every step."
+    },
+    {
+      "question": "How can I contact Tax Habit Advisory?",
+      "answer": "Email taxhabitsolutions@gmail.com, call +91 80765 69863, or use the contact form on taxhabit.in. Our team replies within 24 working hours."
+    }
+  ]
+}
